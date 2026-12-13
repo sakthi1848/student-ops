@@ -7,7 +7,6 @@ A Python CLI utility to record student marks, compute letter grades (`A+` to `F`
 - **Repository:** https://github.com/sakthi1848/student-ops
 - **Main Source File:** [student_ops.py](https://github.com/sakthi1848/student-ops/blob/main/student_ops.py)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ python student_ops.py
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
