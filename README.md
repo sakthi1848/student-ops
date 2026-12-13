@@ -1,2 +1,7 @@
 # student-ops
-Student operations are the basic actions performed on student data in a system. These operations help manage student records efficiently in schools or colleges.
+Student operations utility in Python to record student marks, compute grades, and calculate class statistics.
+
+## How to Run
+```bash
+python student_ops.py
+```
